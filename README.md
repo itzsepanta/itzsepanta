@@ -41,7 +41,7 @@ I work across the stack — from designing backend systems and databases to buil
 
 ---
 
-## What I Do
+## What I Do?
 
 | Area | What that means |
 |------|-----------------|
