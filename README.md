@@ -1,16 +1,53 @@
-## Hi there 👋
+# ItzSepanta
+### Software Engineer | Software Developer
 
-<!--
-**itzsepanta/itzsepanta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Professional Summary
 
-Here are some ideas to get you started:
+Software developer focused on designing, developing, and implementing complex and practical software solutions. Experienced in multiple programming languages, including Rust, Go, Python, TypeScript, JavaScript, Java, Kotlin, and PHP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Experienced in backend development, desktop application development, software architecture, database management, performance optimization, and building independent software solutions.
+
+Capable of analyzing technical challenges, selecting appropriate technologies, designing software architectures, implementing features, and evaluating software quality through testing and validation.
+
+## Technical Skills
+
+### Programming Languages
+- Rust
+- Go
+- Python
+- TypeScript
+- JavaScript
+- Java
+- Kotlin
+- PHP
+
+### Backend & Software Engineering
+- Backend Development
+- Software Architecture
+- Modular Monolith Architecture
+- API Design & Development
+- Concurrent Programming
+- Performance Optimization
+- Event-Driven Architecture
+- Scalable Software Design
+- Software Integration
+- Automated Testing
+
+### Frontend & Desktop Development
+- React
+- TypeScript
+- Vite
+- Tauri
+- HTML5
+- CSS3
+- Desktop Application Development
+
+### Databases & Development Tools
+- PostgreSQL
+- NATS JetStream
+- Git
+- GitHub
+- Linux
+- Windows
+- WSL
+- Code Quality & Review
